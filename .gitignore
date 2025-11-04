@@ -1,0 +1,5 @@
+# Ignorer node-moduler og miljøvariabler
+node_modules/
+.env
+npm-debug.log*
+.DS_Store
